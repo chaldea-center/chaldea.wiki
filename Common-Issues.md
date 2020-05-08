@@ -13,11 +13,17 @@ Could not determine the dependencies of task ':app:lintVitalRelease'.
          ...
 ```
 ### Solution
-A network issue in China, replace `https://storage.googleapis.com/download.flutter.io` with `http://download.flutter.io` in
+Network issue in China, replace `https://storage.googleapis.com/download.flutter.io` with **`http://`**`download.flutter.io` in
 - `flutter/packages/flutter_tools/gradle/resolve_dependencies.gradle`
 - `flutter/packages/flutter_tools/gradle/aar_init_script.gradle`
 - `flutter/packages/flutter_tools/gradle/flutter.gradle`
 
+***
+## 2. It looks like pub.dartlang.org is having some trouble.
+Network error connecting `pub.dartlang.org`. Intl related package or plugin (`Flutter Intl`) may cause the issue.
+### Solution
+- set proxy in terminal
+- unset `FLUTTER_STORAGE_BASE_URL` and `PUB_HOSTED_URL`
+- run pub command again
 
 ***
-
