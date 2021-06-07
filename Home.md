@@ -6,11 +6,11 @@ Chaldea - A cross-platform material planning tool for Fate/Grand Order, which su
 # Install
 see [README](https://github.com/chaldea-center/chaldea/blob/master/README.md)
 
-# How to use
+# Usage
 > under construction
 
 # Support
 If this project is helpful to you and want to support it, you can:
-- [Star](https://github.com/chaldea-center/chaldea/stargazers) the repo
+- [Starring](https://github.com/chaldea-center/chaldea/stargazers) the repo
 - Rate on [Google Play](https://play.google.com/store/apps/details?id=cc.narumi.chaldea) and [App Store](https://apps.apple.com/us/app/chaldea/id1548713491?itsct=apps_box&itscg=30200). Then share it to your friends.
 - [[Donation|Support#Donation]]
